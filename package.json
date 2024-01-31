@@ -1,6 +1,6 @@
 {
   "name": "ton-contract-executor",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "TON Contracts local executor",
   "main": "dist/index.js",
   "repository": "http://github.com/Naltox/ton-contract-executor/",
@@ -33,7 +33,7 @@
   },
   "scripts": {
     "copy:wasm": "cp ./src/vm-exec/vm-exec.js ./dist/vm-exec/vm-exec.js && cp ./src/vm-exec/vm-exec-wasm.js ./dist/vm-exec/vm-exec-wasm.js",
-    "build": "rm -fr dist && yarn tsc && yarn copy:wasm && yarn jest",
+    "build": "node init && rm -fr dist && yarn tsc && yarn copy:wasm && yarn jest",
     "release": "yarn build && yarn publish"
   }
 }
